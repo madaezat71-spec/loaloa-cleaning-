@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>لؤلؤة الأحلام | شركة تنظيف احترافية</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --primary: #0ea5a4;
+  --primary-dark: #0f766e;
+  --bg-light: #f0fdfa;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --text-dark: #0f172a;
+  --text-muted: #64748b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Cairo", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(rgba(15,118,110,0.75), rgba(15,118,110,0.75)),
+    url("https://images.unsplash.com/photo-1581578731548-c64695cc6952")
+    center/cover no-repeat;
+}
+
+/* Card */
+.company-card {
+  background: #fff;
+  width: 92%;
+  max-width: 430px;
+  padding: 34px 26px;
+  border-radius: 28px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0,0,0,.25);
+  animation: fadeUp 1s ease;
+}
+
+.company-logo {
+  width: 120px;
+  margin-bottom: 16px;
+}
+
+.company-name {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.company-tagline {
+  margin: 10px 0 28px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+/* Buttons */
+.action-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 16px;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  transition: all .25s ease;
+}
+
+.action-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(0,0,0,.2);
+}
+
+.call-btn {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+}
+
+.whatsapp-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+}
+
+/* Offer */
+.offer-box {
+  margin-top: 30px;
+  padding: 22px;
+  border-radius: 22px;
+  background: var(--bg-light);
+  border: 1px solid #99f6e4;
+}
+
+.offer-text {
+  font-size: 15px;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.offer-discount {
+  font-size: 34px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+/* Features */
+.features {
+  margin-top: 26px;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 2;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="company-card">
+
+  <img
+    src="https://i.ibb.co/ycfCvLgZ/1000150790.jpg"
+    alt="لؤلؤة الأحلام"
+    class="company-logo"
+  />
+
+  <h1 class="company-name">لؤلؤة الأحلام</h1>
+
+  <p class="company-tagline">
+    شركة متخصصة في خدمات التنظيف الشامل للمنازل والفلل  
+    باستخدام أحدث المعدات وطاقم عمل محترف يلتزم بأعلى معايير الجودة
+  </p>
+
+  <a href="tel:+971542944240" class="action-btn call-btn">
+    📞 اتصل الآن
+  </a>
+
+  <a href="https://wa.me/971542944240" class="action-btn whatsapp-btn">
+    💬 تواصل عبر واتساب
+  </a>
+
+  <div class="offer-box">
+    <div class="offer-text">
+      نحن نهتم بكل تفاصيل النظافة… لتستمتع براحة بالك
+    </div>
+    <div class="offer-discount">
+      خصم 30% لفترة محدودة 🔥
+    </div>
+  </div>
+
+  <div class="features">
+    ✔ عمالة مدربة وموحدة الزي<br />
+    ✔ أدوات ومواد تنظيف حديثة وآمنة<br />
+    ✔ التزام كامل بالمواعيد<br />
+    ✔ جودة مضمونة ورضا العملاء
+  </div>
+
+</div>
+
+</body>
+</html>
